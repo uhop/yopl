@@ -65,8 +65,8 @@
     "deep6": "^1.4.0"
   },
   "devDependencies": {
-    "nano-benchmark": "^1.2.0",
-    "prettier": "^3.9.5",
+    "nano-benchmark": "^1.3.0",
+    "prettier": "^3.10.2",
     "typescript": "^7.0.2"
   }
 }
